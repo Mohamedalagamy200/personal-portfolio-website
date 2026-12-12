@@ -1,0 +1,332 @@
+/* ===== Portfolio styles — Mohamed Elsayed Elagmy ===== */
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* ===== Header / navigation ===== */
+nav {
+  background-color: #5b2a86;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+#home {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16px 32px;
+}
+
+/* Name styling: light color and large font size */
+.profile_name {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.profile_info {
+  color: #d9c7f0;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.topdiv {
+  display: flex;
+  align-items: center;
+}
+
+/* Navigation-bar links */
+.topmenu {
+  color: lightgray;
+  margin: 10px;
+  padding: 10px 14px;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.topmenu:hover {
+  color: white;
+  font-weight: bold;
+  text-decoration: underline;
+}
+
+/* Home icon button: fixed at the bottom-right, goes to the top when clicked */
+.iconbutton {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 56px;
+  height: 56px;
+  background-color: #ffffff;
+  border-radius: 50%;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 50;
+}
+
+.iconbutton a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.iconbutton:hover {
+  background-color: #ffd700;
+}
+
+/* ===== Sections ===== */
+section {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+section h2 {
+  font-size: 28px;
+  color: #5b2a86;
+  margin-bottom: 20px;
+  border-bottom: 3px solid #ffd700;
+  display: inline-block;
+  padding-bottom: 4px;
+}
+
+/* ===== About Me (with hover effect) ===== */
+.about {
+  display: flex;
+  gap: 32px;
+  align-items: center;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.about:hover {
+  box-shadow: 0 8px 24px rgba(91, 42, 134, 0.25);
+  transform: translateY(-4px);
+}
+
+.about-name {
+  font-size: 26px;
+  color: #5b2a86;
+  margin-bottom: 12px;
+}
+
+.profile_image {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  display: block;
+}
+
+.about p {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+/* ===== Skills (with hover effect) ===== */
+.all_skills {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 20px;
+}
+
+.skill {
+  text-align: center;
+  padding: 24px 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-color 0.3s ease;
+}
+
+.skill:hover {
+  box-shadow: 0 8px 20px rgba(91, 42, 134, 0.2);
+  transform: translateY(-5px);
+  border-color: #5b2a86;
+}
+
+.skill h6 {
+  margin: 12px 0 4px;
+  color: #333;
+  font-size: 18px;
+}
+
+.skill p {
+  font-size: 14px;
+  color: #666;
+}
+
+/* ===== Projects (with hover effect) ===== */
+.projects-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.project-card {
+  padding: 24px;
+  border: 1px solid #e0e0e0;
+  border-left: 5px solid #5b2a86;
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, border-left-color 0.3s ease;
+}
+
+.project-card:hover {
+  box-shadow: 0 8px 20px rgba(91, 42, 134, 0.2);
+  transform: translateY(-5px);
+  border-left-color: #ffd700;
+}
+
+.project-card h3 {
+  color: #5b2a86;
+  margin-bottom: 8px;
+}
+
+.project-card p {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.project-card .tech {
+  font-size: 13px;
+  font-weight: bold;
+  color: #888;
+}
+
+/* ===== Recommendations (with hover effect) ===== */
+.recommendations-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.recommendation {
+  padding: 20px 24px;
+  background-color: #faf7ff;
+  border: 1px solid #e6dcf5;
+  border-radius: 10px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease, background-color 0.3s ease;
+}
+
+.recommendation:hover {
+  box-shadow: 0 8px 20px rgba(91, 42, 134, 0.2);
+  transform: translateY(-3px);
+  background-color: #f3ecff;
+}
+
+.recommendation p {
+  font-style: italic;
+  margin-bottom: 8px;
+}
+
+.recommendation span {
+  font-size: 14px;
+  font-weight: bold;
+  color: #5b2a86;
+}
+
+/* ===== Recommendation form ===== */
+.rec-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.rec-form h3 {
+  text-align: center;
+  color: #5b2a86;
+}
+
+.rec-form input,
+.rec-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+}
+
+.rec-form button {
+  padding: 12px;
+  background-color: #5b2a86;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.rec-form button:hover {
+  background-color: #47206b;
+}
+
+/* ===== Popup ===== */
+.popup {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5);
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.popup-box {
+  background-color: #fff;
+  padding: 32px 40px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.popup-box p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.popup-box button {
+  padding: 10px 32px;
+  background-color: #5b2a86;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.popup-box button:hover {
+  background-color: #47206b;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #888;
+  font-size: 14px;
+}
